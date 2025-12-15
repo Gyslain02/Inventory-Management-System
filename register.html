@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register - IMS</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<main class="container">
+    <h1>Register</h1>
+
+    <form id="registerForm">
+        <label>Username:</label>
+        <input type="text" id="regUsername" required>
+
+        <label>Full Name:</label>
+        <input type="text" id="regNames" required>
+
+        <label>Phone Number:</label>
+        <input type="text" id="regPhone" required>
+
+        <label>Password:</label>
+        <input type="password" id="regPassword" required>
+
+        <button type="submit">Register</button>
+    </form>
+
+    <p id="regMessage" class="message"></p>
+    <p>Already have an account? <a href="login.html">Login here</a></p>
+
+    <div class="theme-row">
+        <button id="changeTheme">Toggle Theme</button>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+

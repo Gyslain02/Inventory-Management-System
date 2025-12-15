@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login - IMS</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<main class="container">
+    <h1>Login</h1>
+
+    <form id="loginForm">
+        <label>Username:</label>
+        <input type="text" id="loginUsername" required>
+
+        <label>Password:</label>
+        <input type="password" id="loginPassword" required>
+
+        <button type="submit">Login</button>
+    </form>
+
+    <p id="loginMessage" class="message"></p>
+    <p>Don't have an account? <a href="register.html">Register here</a></p>
+
+    <div class="theme-row">
+        <button id="changeTheme">Toggle Theme</button>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+

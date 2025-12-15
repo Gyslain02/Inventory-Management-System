@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin - IMS</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+    <h2>Admin Dashboard</h2>
+    <div>
+        <span id="adminUser"></span>
+        <button id="logoutBtn">Logout</button>
+    </div>
+</header>
+
+<main class="container admin-grid">
+
+    <section class="card">
+        <h3>Add New User</h3>
+        <form id="adminAddUserForm">
+            <label><span>Username</span><input type="text" id="admUsername" required></label>
+            <label><span>Full Name</span><input type="text" id="admNames" required></label>
+            <label><span>Phone</span><input type="text" id="admPhone" required></label>
+            <label><span>Password</span><input type="password" id="admPassword" required></label>
+            <button type="submit">Add User</button>
+        </form>
+    </section>
+
+    <section class="card">
+        <h3>All Users</h3>
+        <div id="usersList" class="list"></div>
+    </section>
+
+    <section class="card">
+        <h3>All Inventory Items</h3>
+        <div class="search-filter">
+            <select id="adminUserFilter">
+                <option value="">All users</option>
+            </select>
+            <select id="adminStatusFilter">
+                <option value="">All statuses</option>
+                <option value="Available">Available</option>
+                <option value="Out of Stock">Out of Stock</option>
+                <option value="Pending">Pending</option>
+            </select>
+            <input id="adminSearch" placeholder="Search items...">
+        </div>
+        <div id="adminItemsList" class="list"></div>
+    </section>
+
+    <div class="theme-row">
+        <button id="changeTheme">Toggle Theme</button>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
+

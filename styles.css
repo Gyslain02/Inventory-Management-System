@@ -1,0 +1,479 @@
+/* register/login/admin/inventory */
+body {
+    background: #f0f2f5;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+a {
+    text-decoration: none;
+    color: #2563eb;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* CONTAINERS register & login */
+.container {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.container h1 {
+    color: black;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* REGISTER FORM */
+form#registerForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    background: aquamarine;
+}
+
+form#registerForm label {
+    font-weight: bold;
+    color: black;
+    display: flex;
+    flex-direction: column;
+}
+
+form#registerForm input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    color: black;
+}
+
+form#registerForm button {
+    background: green;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+form#registerForm button:hover {
+    opacity: 0.9;
+}
+
+/* LOGIN FORM */
+form#loginForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    background: steelblue;
+}
+
+form#loginForm label {
+    font-weight: bold;
+    color: black;
+    display: flex;
+    flex-direction: column;
+}
+
+form#loginForm input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    color: black;
+}
+
+form#loginForm button {
+    background: #1e40af;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+form#loginForm button:hover {
+    opacity: 0.9;
+}
+
+/* TEXT & MESSAGES */
+.message {
+    margin-top: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* THEME BUTTON */
+.theme-row button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.theme-row button:hover {
+    opacity: 0.9;
+}
+
+/* INVENTORY PAGE  */
+
+/* Topbar */
+.topbar {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.topbar h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    margin-right: auto;
+}
+
+.topbar button {
+    background-color: #2563eb;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.topbar button:hover {
+    opacity: 0.9;
+}
+
+/* Inventory container */
+.container.inventory-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+    max-width: 900px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Controls area */
+.controls {
+    background-color: darkgrey;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.container.inventory-container h2,
+.container.inventory-container h3 {
+    color: black;
+}
+
+/* Form */
+#itemForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#itemForm label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: black;
+}
+
+#itemForm input,
+#itemForm select,
+#itemForm option {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: white;
+    color: black;
+}
+
+#saveItem {
+    background-color: #10b981;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#saveItem:hover {
+    opacity: 0.9;
+}
+
+/* Search+filter */
+.search-filter {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.search-filter input,
+.search-filter select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background: white;
+    color: black;
+}
+
+/* Items */
+#itemsList {
+    background: darkgrey;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    min-height: 100px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* ADMIN PAGE STYLES */
+
+.container.admin-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 100%;
+    max-width: 900px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.container.admin-grid .card {
+    background-color: slategrey;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.container.admin-grid h2,
+.container.admin-grid h3 {
+    color: black;
+}
+
+/* Admin add user form */
+#adminAddUserForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#adminAddUserForm label {
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    color: black;
+    gap: 10px;
+}
+#adminAddUserForm label span {
+    width: 120px;
+    display: inline-block;
+}
+
+#adminAddUserForm input {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    color: black;
+    background: white;
+    max-width: 100px;
+}
+
+#adminAddUserForm button {
+    background-color: #10b981;
+    width: 200px;
+    margin: auto;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+#adminAddUserForm button:hover {
+    opacity: 0.9;
+}
+
+/* Admin search+filter */
+.search-filter input,
+.search-filter select {
+    background: white;
+    color: black;
+}
+
+/* Admin lists */
+#usersList,
+#adminItemsList {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    min-height: 100px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .container.inventory-container,
+    .container.admin-grid {
+        padding: 10px;
+        max-width: 100%;
+    }
+
+    .search-filter {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 15px;
+    }
+}
+
+/* DARK / LIGHT THEME */
+
+/* LIGHT THEME (default) */
+body.light {
+    background-color: #f0f2f5;
+    color: #000000;
+}
+
+body.light .container {
+    background-color: #ffffff;
+}
+
+body.light form#registerForm {
+    background-color: aquamarine;
+    color: black;
+}
+
+body.light form#loginForm {
+    background-color: steelblue;
+    color: black;
+}
+
+body.light #itemForm,
+body.light #adminAddUserForm {
+    background-color: white;
+    color: black;
+}
+
+body.light input,
+body.light select,
+body.light textarea {
+    background-color: white;
+    color: black;
+    border: 1px solid #ccc;
+}
+
+body.light button {
+    opacity: 1;
+}
+
+/* Topbar */
+body.light .topbar {
+    background-color: #1e3a8a;
+    color: white;
+}
+
+/* Lists */
+body.light #itemsList,
+body.light #usersList,
+body.light #adminItemsList {
+    background-color: white;
+    color: black;
+}
+
+/* DARK THEME */
+body.dark {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+body.dark .container {
+    background-color: #2c2c2c;
+}
+
+body.dark form#registerForm,
+body.dark form#loginForm,
+body.dark #itemForm,
+body.dark #adminAddUserForm {
+    background-color: #2c2c2c;
+    color: #ffffff;
+}
+
+body.dark input,
+body.dark select,
+body.dark textarea {
+    background-color: #3c3c3c;
+    color: #ffffff;
+    border: 1px solid #555;
+}
+
+body.dark button {
+    opacity: 1;
+}
+
+/* Topbar */
+body.dark .topbar {
+    background-color: #111827;
+    color: #ffffff;
+}
+
+/* Lists */
+body.dark #itemsList,
+body.dark #usersList,
+body.dark #adminItemsList {
+    background-color: #3c3c3c;
+    color: white;
+}
+
+/* Optional hover for buttons */
+body.dark button:hover {
+    opacity: 0.9;
+}
+
+/* Message */
+.message{
+  margin-top:10px;
+  padding:8px;
+  font-size:14px;
+}
+.message.success{ color:green; }
+.message.error{ color:red; }
+
